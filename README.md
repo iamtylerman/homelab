@@ -27,3 +27,8 @@ A separate Linux workstation runs Ansible, schedules backups and scans images. O
 | [Roadmap](roadmap/README.md) | Planned expansion to six nodes and the quorum decision |
 
 Browse the [six architecture diagrams](diagrams/README.md) or the [screenshot plan](images/screenshots/README.md). This repository contains engineering notes and diagrams. Operational inventory, deployment credentials and raw evidence stay outside it.
+
+## Companion repositories
+
+- [ansible-kubernetes](https://github.com/iamtylerman/ansible-kubernetes) contains the reusable provisioning roles and offline inventory checks.
+- [devsecops-lab](https://github.com/iamtylerman/devsecops-lab) includes a synthetic scan comparison and the evidence verifier behind the remediation analysis.
